@@ -1,0 +1,11 @@
+cd C:\Users\gayat\downloads\saas-dashboard
+
+@"
+node_modules/
+.env
+__pycache__/
+*.pyc
+venv/
+.next/
+"@ | Out-File -FilePath .gitignore -Encoding utf8
+
